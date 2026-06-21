@@ -1,0 +1,30 @@
+# Environnements Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Données (volumineuses, ne pas versionner)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Secrets
+.env
+
+# Sorties générées
+outputs/*
+!outputs/.gitkeep
+
+# Fichiers LaTeX auxiliaires
+reports/*.aux
+reports/*.log
+reports/*.toc
+reports/*.out
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

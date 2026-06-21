@@ -1,0 +1,77 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[french]{babel}
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{hmargin=2.5cm,vmargin=2.5cm}
+\title{\textbf{Agent de Veille Scientifique et Technologique avec Citations} \\
+\large Application à l'Intelligence Ambiante et au Machine Learning}
+\author{Omar Benihya \\ \textit{Master 1 Data Science - Aix-Marseille Université}}
+\date{Soutenance : 30 Juin 2026}
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+
+\section{Introduction et Problématique}
+
+\subsection{Le paradigme de l'Intelligence Ambiante (AmI)}
+% Définition du domaine AmI, ses trois composantes constitutives (IoT, ingénierie
+% matérielle, apprentissage automatique), et justification du périmètre disciplinaire
+% retenu pour ce travail (architecture logicielle et modèles prédictifs).
+L'Intelligence Ambiante (AmI) est par nature un domaine d'\'etude profond\'ement
+interdisciplinaire, se d\'efinissant classiquement comme la convergence de l'Internet
+des Objets (IoT), de l'ing\'enierie mat\'erielle (d\'eploiement de capteurs) et de
+l'apprentissage automatique (mod\'elisation pr\'edictive appliqu\'ee aux syst\`emes
+ambiants).
+
+Ce travail restreint volontairement son p\'erim\`etre disciplinaire \`a cette derni\`ere
+composante, c'est-\`a-dire aux architectures logicielles et aux mod\`eles pr\'edictifs
+appliqu\'es aux syst\`emes ambiants, excluant de facto les contributions relevant
+exclusivement de la couche physique (capteurs, r\'eseau, signal).
+
+\subsection{Problématique : porosité disciplinaire et bruit informationnel}
+% Pourquoi une simple requête lexicale/API ne suffit pas, et pourquoi un agent LLM
+% avec un grounding strict est nécessaire pour résoudre ce bruit.
+Cette transversalit\'e du domaine pose un d\'efi critique lors de l'automatisation
+d'une veille scientifique. Une approche na\"ive de r\'ecup\'eration d'information, qui
+reposerait exclusivement sur une recherche lexicale (requ\^etes par mots-cl\'es tels
+que "ambient intelligence" ou "context-aware"), tend \`a g\'en\'erer un volume
+important de bruit documentaire, se traduisant par un taux \'elev\'e de faux positifs.
+Sans contrainte suppl\'ementaire, le syst\`eme risque d'ing\'erer :
+\begin{itemize}
+    \item Des publications d'ing\'enierie mat\'erielle pure (architecture physique IoT,
+    contraintes de soudure, protocoles de routage r\'eseau de bas niveau).
+    \item Des \'etudes th\'eoriques sur l'acquisition de donn\'ees quantitatives
+    (physique des capteurs, traitement pur du signal), d\'epourvues de toute couche
+    d'apprentissage statistique.
+\end{itemize}
+
+Le p\'erim\`etre de ce projet ciblant l'architecture logicielle, l'entra\^inement de
+mod\`eles pr\'edictifs et leur application aux syst\`emes ambiants, une simple \'equation
+de recherche textuelle s'av\`ere algorithmiquement insuffisante. Il est par cons\'equent
+imp\'eratif de concevoir un Agent de Veille capable d'op\'erer un filtrage strict,
+croisant la pertinence s\'emantique avec des fronti\`eres disciplinaires explicites.
+
+C'est la r\'esolution de ce bruit informationnel qui constitue le c\oe ur technique de
+ce travail. L'objectif final est la production d'une synth\`ese exploitable et
+syst\'ematiquement sourc\'ee, dont la fiabilit\'e des r\'ef\'erences est garantie par un
+m\'ecanisme de citation grounding.
+
+\subsection{Objectifs et contributions du stage}
+% Annonce explicite de ce qui est apporté par le stage : l'agent, son périmètre,
+% le moteur de ranking comparé, et le mécanisme de citation grounding. Sert de
+% transition vers le chapitre méthodologique.
+
+\section{Méthodologie de Collecte et d'Extraction}
+
+\subsection{Filtrage Sémantique et Théorie des Ensembles sur l'API arXiv}
+% Justification de la requête booléenne : (AmI mots-clés) AND (Catégories CS).
+
+\subsection{Architecture et Schéma de Données (SQL)}
+% Description du traitement du flux XML et normalisation des métadonnées (nettoyage
+% des \n, formatage des dates).
+
+\end{document}
