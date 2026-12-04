@@ -3,7 +3,7 @@ tfidf_ranking.py
 
 Moteur de ranking lexical par TF-IDF et similarité cosinus (section 4.1).
 
-Auteur : Omar Benihya — M1 Data Science, Aix-Marseille Université
+Auteur : Omar Benihya & BEL-KHSIRY YASSINE — M2 Data Science, Aix-Marseille Université
 """
 
 from __future__ import annotations

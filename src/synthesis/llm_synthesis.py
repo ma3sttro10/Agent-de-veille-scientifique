@@ -4,7 +4,7 @@ llm_synthesis.py
 Génération de la synthèse multi-documents par LLM local (section 6.2 du
 rapport). Modèle : Mistral-7B-Instruct, exécuté sur GPU (Colab/Kaggle).
 
-Auteur : Omar Benihya — M1 Data Science, Aix-Marseille Université
+Auteur : Omar Benihya & BEL-KHSIRY YASSINE — M2 Data Science, Aix-Marseille Université
 """
 
 from __future__ import annotations

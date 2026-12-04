@@ -6,7 +6,7 @@ Fusion des classements lexical et sémantique (section 4.4 du rapport).
 Deux stratégies : fusion pondérée par score normalisé (min-max) et
 Reciprocal Rank Fusion (RRF).
 
-Auteur : Omar Benihya — M1 Data Science, Aix-Marseille Université
+Auteur : Omar Benihya & BEL-KHSIRY YASSINE — M2 Data Science, Aix-Marseille Université
 """
 
 from __future__ import annotations

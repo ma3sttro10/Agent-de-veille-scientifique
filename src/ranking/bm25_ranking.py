@@ -3,7 +3,7 @@ bm25_ranking.py
 
 Moteur de ranking lexical probabiliste par BM25/Okapi (section 4.2 du rapport).
 
-Auteur : Omar Benihya — M1 Data Science, Aix-Marseille Université
+Auteur : Omar Benihya — M2 Data Science, Aix-Marseille Université
 """
 
 from __future__ import annotations

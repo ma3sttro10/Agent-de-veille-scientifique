@@ -4,7 +4,7 @@ evaluation_metrics.py
 Métriques d'évaluation du ranking (section 4.5 du rapport) :
 NDCG@k, MAP@k et intervalles de confiance par bootstrap.
 
-Auteur : Omar Benihya — M1 Data Science, Aix-Marseille Université
+Auteur : Omar Benihya — M2 Data Science, Aix-Marseille Université
 """
 
 from __future__ import annotations

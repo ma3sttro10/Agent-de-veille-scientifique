@@ -5,7 +5,7 @@ Moteur de ranking sémantique par embeddings de phrases (section 4.3 du rapport)
 
 Modèle : sentence-transformers/all-MiniLM-L6-v2 (dimension 384).
 
-Auteur : Omar Benihya — M1 Data Science, Aix-Marseille Université
+Auteur : Omar Benihya & BEL-KHSIRY YASSINE — M2 Data Science, Aix-Marseille Université
 """
 
 from __future__ import annotations

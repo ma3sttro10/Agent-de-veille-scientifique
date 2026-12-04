@@ -4,7 +4,7 @@ inspect_embedding_only_results.py
 Inspection des documents remontés uniquement par les embeddings, absents
 des tops 10 TF-IDF et BM25 (section 4.3 du rapport).
 
-Auteur : Omar Benihya — M1 Data Science, Aix-Marseille Université
+Auteur : Omar Benihya & BEL-KHSIRY YASSINE — M2 Data Science, Aix-Marseille Université
 """
 
 from __future__ import annotations
