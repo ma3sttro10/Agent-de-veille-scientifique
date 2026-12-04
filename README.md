@@ -44,7 +44,7 @@ Auteurs : **Omar Benihya** & **Yassine Bel-khsiry**.
 ## Structure du projet
 
 ```
-stage/
+.
 ├── app.py                 Interface Streamlit (dashboard)
 ├── data/
 │   ├── raw/               Données brutes arXiv (non versionnées)
@@ -57,7 +57,6 @@ stage/
 │   └── synthesis/         Résumé extractif, synthèse LLM, citation grounding
 ├── notebooks/             Analyse exploratoire
 ├── tests/                 Tests unitaires (pytest)
-├── reports/               Rapport LaTeX
 ├── outputs/               Notes de veille générées
 ├── requirements.txt
 └── README.md
